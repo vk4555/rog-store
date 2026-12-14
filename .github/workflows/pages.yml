@@ -1,24 +1,34 @@
-name: Deploy ROG HUB Store
+name: Build & Deploy ROG HUB Store
 on:
   push:
     branches: [ main ]
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 jobs:
-  deploy:
+  build_and_deploy:
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Prepare Site
+      - uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.7'
+      - name: Build ROG Hub Store APK
+        run: gradle assembleRelease
+      - name: Prepare Site & APK Artifact
         run: |
           mkdir -p _site
           cp index.html store-config.json apps.json _site/
+          cp app/build/outputs/apk/release/app-release.apk _site/ROGHubStore.apk
           touch _site/.nojekyll
       - uses: actions/upload-pages-artifact@v3
         with:
