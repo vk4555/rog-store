@@ -14,7 +14,7 @@
     "badge": "NEW RELEASE",
     "iconBg": "linear-gradient(135deg,#00f0ff,#0066ff)",
     "iconText": "RM",
-    "apkUrl": "https://github.com/vk4555/ROG-Music/releases/download/v1.0/ROG-Music-Pro.apk",
+    "apkUrl": "https://github.com/vk4555/ROG-Music/releases/download/v1.1.0/ROG-Music-v1.1.0.apk",
     "changelog": "320kbps pure background audio queue, instant Play/Pause sync, Bluetooth/wired headphone Next/Prev controls, screen-off auto-next, and PIN-protected Admin Panel.",
     "description": "Zero-ads Data-Saver HD music streaming app with 90% lower data usage, smart duplicate/Haryanvi search filter, Light & Dark themes, and custom Play-Next queue.",
     "permissions": [
