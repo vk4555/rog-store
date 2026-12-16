@@ -2,17 +2,12 @@
 <html lang="en" data-theme="crimson">
 <head>
 <script>
-(function(){
-  try {
-    for (let i = 0; i < localStorage.length; i++) {
-      const k = localStorage.key(i);
-      const v = localStorage.getItem(k) || '';
-      if (v.includes('Live FPS & Aim HUD') && !v.includes('rog-music-pro')) {
-        localStorage.removeItem(k);
-      }
-    }
-  } catch(e) {}
-})();
+try {
+  const saved = JSON.parse(localStorage.getItem("rog_custom_apps") || "[]");
+  if (!Array.isArray(saved) || saved.length < 5) {
+    localStorage.removeItem("rog_custom_apps");
+  }
+} catch(e) { localStorage.removeItem("rog_custom_apps"); }
 </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -617,7 +612,7 @@ async function saveBranding(syncGlobal) {
 
   try {
     await pushGitHubFile("store-config.json", JSON.stringify(storeConfig, null, 2), token, "Admin: Update global theme & logo");
-    await pushGitHubFile('apps.json?v=' + Date.now(), JSON.stringify(appsData, null, 2), token, "Admin: Update store apps catalog");
+    await pushGitHubFile("apps.json", JSON.stringify(appsData, null, 2), token, "Admin: Update store apps catalog");
     alert("🌍 Published! Global theme, logo & apps will update for all visitors within ~45 seconds.");
   } catch (err) {
     alert("❌ GitHub Sync Error: " + err.message);
