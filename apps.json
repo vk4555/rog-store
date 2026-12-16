@@ -3,7 +3,7 @@
     "id": "rog-music-pro",
     "name": "ROG Music Pro",
     "package": "com.roghub.music",
-    "version": "v1.1.0",
+    "version": "v1.1.1",
     "size": "8.93 MB",
     "category": "Music & Audio",
     "developer": "VK4555 Dev",
@@ -14,7 +14,7 @@
     "badge": "NEW RELEASE",
     "iconBg": "linear-gradient(135deg,#00f0ff,#0066ff)",
     "iconText": "RM",
-    "apkUrl": "./apks/ROG-Music-v1.1.0.apk",
+    "apkUrl": "./apks/ROG-Music-v1.1.1.apk",
     "changelog": "320kbps pure background audio queue, instant Play/Pause sync, Bluetooth/wired headphone Next/Prev controls, screen-off auto-next, and PIN-protected Admin Panel.",
     "description": "Zero-ads Data-Saver HD music streaming app with 90% lower data usage, smart duplicate/Haryanvi search filter, Light & Dark themes, and custom Play-Next queue.",
     "permissions": [
