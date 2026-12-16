@@ -1,6 +1,19 @@
 <!DOCTYPE html>
 <html lang="en" data-theme="crimson">
 <head>
+<script>
+(function(){
+  try {
+    for (let i = 0; i < localStorage.length; i++) {
+      const k = localStorage.key(i);
+      const v = localStorage.getItem(k) || '';
+      if (v.includes('Live FPS & Aim HUD') && !v.includes('rog-music-pro')) {
+        localStorage.removeItem(k);
+      }
+    }
+  } catch(e) {}
+})();
+</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>ROG HUB STORE (@roghub.global) — Official Android App Store</title>
