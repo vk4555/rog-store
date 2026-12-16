@@ -604,7 +604,7 @@ async function saveBranding(syncGlobal) {
 
   try {
     await pushGitHubFile("store-config.json", JSON.stringify(storeConfig, null, 2), token, "Admin: Update global theme & logo");
-    await pushGitHubFile("apps.json", JSON.stringify(appsData, null, 2), token, "Admin: Update store apps catalog");
+    await pushGitHubFile('apps.json?v=' + Date.now(), JSON.stringify(appsData, null, 2), token, "Admin: Update store apps catalog");
     alert("🌍 Published! Global theme, logo & apps will update for all visitors within ~45 seconds.");
   } catch (err) {
     alert("❌ GitHub Sync Error: " + err.message);
