@@ -4,7 +4,7 @@
     "name": "KALI LINEX GG",
     "package": "com.kalilinex.gg",
     "version": "v9.7",
-    "size": "6.80 MB",
+    "size": "11.16 MB",
     "category": "Gaming & Performance",
     "developer": "VK4555 Dev",
     "rating": 4.9,
@@ -14,7 +14,7 @@
     "badge": "FEATURED",
     "iconBg": "linear-gradient(135deg,#00e5ff,#ff1744)",
     "iconText": "KL",
-    "apkUrl": "https://github.com/vk4555/KALI-LINEX-GG/releases/latest/download/KALI-LINEX-GG-v9.7.apk",
+    "apkUrl": "https://vk4555.github.io/rog-store/apks/KALI-LINEX-GG-v9.7.apk",
     "changelog": "v9.7 Lightweight Edition: Slim Micro-Pill HUD, 39.5\u00b0C Cryo Thermal-Guard, 45s AI RAM Guard, and Single-Mode Devil Overdrive.",
     "description": "Ultra-lightweight Sci-Fi gaming performance suite featuring Quantum Overdrive modes, Cryo Thermal-Guard, Slim Micro-Pill floating HUD, precision Aim-Dot overlay, and Shizuku + Non-Root support.",
     "permissions": [
