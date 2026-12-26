@@ -1,5 +1,32 @@
 [
   {
+    "id": "kali-linex-gg",
+    "name": "KALI LINEX GG",
+    "package": "com.kalilinex.gg",
+    "version": "v9.7",
+    "size": "6.80 MB",
+    "category": "Gaming & Performance",
+    "developer": "VK4555 Dev",
+    "rating": 4.9,
+    "downloads": "15.2K+",
+    "verified": true,
+    "aiScore": 99,
+    "badge": "FEATURED",
+    "iconBg": "linear-gradient(135deg,#00e5ff,#ff1744)",
+    "iconText": "KL",
+    "apkUrl": "https://github.com/vk4555/KALI-LINEX-GG/releases/latest/download/KALI-LINEX-GG-v9.7.apk",
+    "changelog": "v9.7 Lightweight Edition: Slim Micro-Pill HUD, 39.5\u00b0C Cryo Thermal-Guard, 45s AI RAM Guard, and Single-Mode Devil Overdrive.",
+    "description": "Ultra-lightweight Sci-Fi gaming performance suite featuring Quantum Overdrive modes, Cryo Thermal-Guard, Slim Micro-Pill floating HUD, precision Aim-Dot overlay, and Shizuku + Non-Root support.",
+    "permissions": [
+      "SYSTEM_ALERT_WINDOW",
+      "SHIZUKU_API",
+      "BATTERY_STATS",
+      "KILL_BACKGROUND_PROCESSES",
+      "INTERNET"
+    ],
+    "updatedAt": "2026-12-26"
+  },
+  {
     "id": "rog-music-pro",
     "name": "ROG Music Pro",
     "package": "com.roghub.music",
