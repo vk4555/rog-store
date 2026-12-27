@@ -83,7 +83,7 @@
     "name": "TMP HUNTER",
     "package": "com.vk4555.temphunter",
     "version": "v7.0",
-    "size": "5.20 MB",
+    "size": "27.77 MB",
     "category": "Root & KernelSU",
     "developer": "VK4555 Dev",
     "rating": 4.8,
@@ -93,7 +93,7 @@
     "badge": "ROOT TOOL",
     "iconBg": "linear-gradient(135deg,#00e676,#00897b)",
     "iconText": "TH",
-    "apkUrl": "https://github.com/vk4555/Temp/releases/download/v1.0/TEMP-HUNTER.apk",
+    "apkUrl": "TMP-HUNTER.apk",
     "changelog": "Added automatic KernelSU & KernelSU-Next (libksud.so) environment detection and curated GitHub temp-root methods.",
     "description": "Danger Sci-Fi War-Room HUD Suite with Demon Boot Loader, 11 Native/LKM/VIP Engines & OPPO 5.15 LKM Support.",
     "permissions": [
